@@ -1,0 +1,103 @@
+{
+  "jobs": [
+    {
+      "title": "Bash",
+      "type": "Full-Time",
+      "location": "Aliquam qui ab quo a",
+      "description": "Quod voluptas ut ull",
+      "salary": "$175K - $200K",
+      "company": {
+        "name": "Salas Mcgee Plc",
+        "description": "Laborum Tempore id",
+        "contactEmail": "xadynu@mailinator.com",
+        "contactPhone": "+1 (799) 296-5943"
+      },
+      "id": "RRZfu_1JiSk"
+    },
+    {
+      "title": "ddsdsf",
+      "type": "Full-Time",
+      "location": "tgghghgh",
+      "description": "ddsfdsfd",
+      "salary": "$80K - $90K",
+      "company": {
+        "name": "ddsfdfs",
+        "description": "dsf",
+        "contactEmail": "ddfd@gmail.com",
+        "contactPhone": "45545656656"
+      },
+      "id": "0KcPZoIi9_c"
+    },
+    {
+      "title": "Sybill Orr",
+      "type": "Part-Time",
+      "location": "Sunt quae ab do sed ",
+      "description": "Est aliqua Incididu",
+      "salary": "$150K - $175K",
+      "company": {
+        "name": "Weaver and Adkins LLC",
+        "description": "Et tempora tempor di",
+        "contactEmail": "hujazirucy@mailinator.com",
+        "contactPhone": "+1 (546) 503-8002"
+      },
+      "id": "aDXP-6fQpIM"
+    },
+    {
+      "title": "Libby Mack",
+      "type": "Full-Time",
+      "location": "Cillum in architecto",
+      "description": "Voluptas placeat te",
+      "salary": "$80K - $90K",
+      "company": {
+        "name": "Merrill Witt Inc",
+        "description": "Aut quae aliquip sin",
+        "contactEmail": "zupah@mailinator.com",
+        "contactPhone": "+1 (924) 523-7659"
+      },
+      "id": "Y8jOcJBvfwQ"
+    },
+    {
+      "title": "Jarrod Rasmussen",
+      "type": "Part-Time",
+      "location": "Mollit ut sequi volu",
+      "description": "Autem numquam eiusmo",
+      "salary": "$80K - $90K",
+      "company": {
+        "name": "Santos and Calhoun LLC",
+        "description": "Est deserunt iste no",
+        "contactEmail": "hiwazasapy@mailinator.com",
+        "contactPhone": "+1 (797) 816-9705"
+      },
+      "id": "oMnAINxfZR0"
+    },
+    {
+      "title": "Jerry Wilson",
+      "type": "Internship",
+      "location": "Vel lorem suscipit a",
+      "description": "Magnam Nam proident",
+      "salary": "Over $200K",
+      "company": {
+        "name": "Alvarez Charles Plc",
+        "description": "Magna cillum laborio",
+        "contactEmail": "docutal@mailinator.com",
+        "contactPhone": "+1 (327) 314-9344"
+      },
+      "id": "IxYSoWTLpHA"
+    },
+    {
+      "title": "Patricia Leonard",
+      "type": "Internship",
+      "location": "Id voluptatem Paria",
+      "description": "Architecto nisi volu",
+      "salary": "$150K - $175K",
+      "company": {
+        "name": "Vasquez Sheppard Inc",
+        "description": "Minim exercitationem",
+        "contactEmail": "kevumarocu@mailinator.com",
+        "contactPhone": "+1 (937) 535-6651"
+      },
+      "id": "Ym3Y2yXBwlY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
